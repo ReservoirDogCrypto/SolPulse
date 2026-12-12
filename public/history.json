@@ -4926,5 +4926,19 @@
   "tvl_usd": 4022055345,
   "stablecoin_supply_usd": 12786823641,
   "dex_volume_24h_usd": 1160867844
+ },
+ {
+  "ts": "2026-12-12T05:10:26.898244+00:00",
+  "tps": 1513.0,
+  "tps_non_vote": 1513.0,
+  "slot_time_ms": 212,
+  "validators_active": 636,
+  "validators_delinquent": 45,
+  "delinquency_pct": 6.61,
+  "nakamoto_coefficient": 18,
+  "sol_price_usd": 57.94,
+  "tvl_usd": 4033851596,
+  "stablecoin_supply_usd": 12971202221,
+  "dex_volume_24h_usd": 1110788664
  }
 ]
